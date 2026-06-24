@@ -8,7 +8,7 @@ public class Main {
         System.out.println("Задача 1");
 
         int[] inputArray1 = {5000, 3000, 8000, 6000, 4000};
-        int maxSum = 0;
+        int maxSum = inputArray1[0];
         int minSum = inputArray1[0];
         int midSum = 0;
         int sum1 = 0;
@@ -64,13 +64,13 @@ public class Main {
         System.out.println("Задача 4");
 
         int[] inputArray4 = {5000, 3000, -8000, 6000, -4000};
-        boolean[] outputArray4 = new boolean[5];
+        boolean[] outputArray4 = new boolean[1];
 
-        for (int i = 0; i < inputArray3.length; i++){
-            if (inputArray4[i] >= 0) {
-                outputArray4[i] = true;
+        for (int i = 0; i < inputArray4.length; i++){
+            if (inputArray4[i] > 0) {
+                outputArray4[0] = true;
             }else {
-                outputArray4[i] = false;
+                outputArray4[0] = false;
                 break;
             }
         }
@@ -82,16 +82,14 @@ public class Main {
 
 
         int[] inputArray5 = {5000, 3000, -8000, 6000, -4000};
-        boolean[] outputArray5 = new boolean[5];
+        int[] outputArray5 = new int[1];
         int totalRentMonths = 0;
 
         for (int i = 0; i < inputArray5.length; i++){
             if (inputArray5[i] > 0){
-                outputArray5[i] = true;
-                totalRentMonths++;
+                outputArray5[0] += 1;
             }
         }
-        System.out.println("Количество рентабельных месяцев:" + totalRentMonths);
         System.out.println(Arrays.toString(inputArray5));
         System.out.println(Arrays.toString(outputArray5));
 
